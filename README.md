@@ -83,6 +83,12 @@ Everything profiled for DuckDuckGo is published on APIs.io rather than in this r
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [DuckDuckGo Agentic Access](https://apis.io/agentic-access/duckduckgo/duckduckgo-agentic-access/)
+
 #### JSON Schema (2)
 
 The data models the API reads and writes.
@@ -124,61 +130,72 @@ Postman and Open Collection request collections.
 - [DuckDuckGo Instant Answer Bangs API](https://apis.io/collections/duckduckgo/open-duckduckgo-bangs-api/)
 - [DuckDuckGo Instant Answer Instant Answers API](https://apis.io/collections/duckduckgo/open-duckduckgo-instant-answers-api/)
 
-#### Governance rules (2)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [DuckDuckGo Instant Answers Api Phrasing Overlay](https://apis.io/overlays/duckduckgo/duckduckgo-instant-answers-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [DuckDuckGo — jsonschema rules](https://apis.io/rules/duckduckgo/duckduckgo-jsonschema-spectral-rules/)
+- [DuckDuckGo API Rules](https://apis.io/rules/duckduckgo/duckduckgo-rules/)
 - [DuckDuckGo — instant answer rules](https://apis.io/rules/duckduckgo/instant-answer-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Duckduckgo Domain Security](https://apis.io/security/duckduckgo/duckduckgo-domain-security/)
-- [Duckduckgo Vulnerability Disclosure](https://apis.io/security/duckduckgo/duckduckgo-vulnerability-disclosure/)
+- [DuckDuckGo Domain Security](https://apis.io/security/duckduckgo/duckduckgo-domain-security/)
+- [DuckDuckGo Vulnerability Disclosure](https://apis.io/security/duckduckgo/duckduckgo-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Duckduckgo Plans Pricing](https://apis.io/plans/duckduckgo/duckduckgo-plans-pricing/)
+- [DuckDuckGo Plans Pricing](https://apis.io/plans/duckduckgo/duckduckgo-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Duckduckgo Rate Limits](https://apis.io/rate-limits/duckduckgo/duckduckgo-rate-limits/)
+- [DuckDuckGo Rate Limits](https://apis.io/rate-limits/duckduckgo/duckduckgo-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Duckduckgo Finops](https://apis.io/finops/duckduckgo/duckduckgo-finops/)
+- [DuckDuckGo Finops](https://apis.io/finops/duckduckgo/duckduckgo-finops/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://duckduckgo.com/)
+- [Getting started](https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/getting-started)
+- [Support](https://support.duckduckgo.com/)
 - [Blog](https://spreadprivacy.com/)
+- [Security](https://duckduckgo.com/duckduckgo-help-pages/privacy-pro/vpn/security)
+- [Terms of service](https://duckduckgo.com/terms)
 - [Privacy policy](https://duckduckgo.com/privacy)
 - [GitHub](https://github.com/duckduckgo)
 
 ## API Evangelist rating
 
-**Kin Score 38.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 40.7** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
-| Contract quality | 57.8 |
+| Contract quality | 62.9 |
 | Contract governance | 27.3 |
-| Operational transparency | 26.3 |
+| Operational transparency | 35.7 |
 | Developer ergonomics | 21.4 |
-| Access clarity | 28.9 |
+| Access clarity | 27.7 |
 
-**Agent readiness 21.6** — agent-aware
+**Agent readiness 20.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -201,6 +218,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 20.6** — Horizontal (data, software, accessibility, platform)
 
