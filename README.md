@@ -130,10 +130,11 @@ Postman and Open Collection request collections.
 - [DuckDuckGo Instant Answer Bangs API](https://apis.io/collections/duckduckgo/open-duckduckgo-bangs-api/)
 - [DuckDuckGo Instant Answer Instant Answers API](https://apis.io/collections/duckduckgo/open-duckduckgo-instant-answers-api/)
 
-#### Overlays (1)
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
+- [DuckDuckGo Instant Answers Api Overlay](https://apis.io/overlays/duckduckgo/duckduckgo-instant-answers-api-overlay/)
 - [DuckDuckGo Instant Answers Api Phrasing Overlay](https://apis.io/overlays/duckduckgo/duckduckgo-instant-answers-api-phrasing-overlay/)
 
 #### Governance rules (3)
